@@ -176,7 +176,7 @@ export function BookCard({ book, onDownloadClick, onPurchaseClick }: BookCardPro
                     : "border-white/20 text-white hover:bg-white/5"
                     }`}
                 >
-                  Summary <FileText className="w-4 h-4" />
+                  <FileText className="w-4 h-4" />
                 </Button>
               </Link>
             )}
