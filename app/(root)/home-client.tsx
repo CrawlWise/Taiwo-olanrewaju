@@ -25,6 +25,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import Partners from "@/components/partners/partners";
+import GoogleReviews from "@/components/reviews/google-reviews";
 
 const fadeIn = {
   initial: { opacity: 0, y: 20 },
@@ -602,6 +603,9 @@ export default function HomeClient({ initialBlogPosts, initialFreeBook }: HomeCl
           </div>
         </div>
       </section>
+
+      {/* Google Reviews Section */}
+      {/* <GoogleReviews /> */}
 
       {/* Blog Preview Section */}
       <section className="py-24 bg-white relative overflow-hidden">

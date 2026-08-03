@@ -31,6 +31,7 @@ export interface BookCardHardCopyProps {
 
 export interface Book {
   title: string;
+  slug?: string;
   summary?: string;
   price?: number;
   isbn?: string;
