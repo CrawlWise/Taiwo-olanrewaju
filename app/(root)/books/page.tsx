@@ -28,6 +28,7 @@ export default async function BooksPage() {
     store.books?.forEach((book: any) => {
       const bookWithTier: Book = {
         title: book.title,
+        slug: book.slug,
         summary: book.summary,
         price: book.price,
         isbn: book.isbn,

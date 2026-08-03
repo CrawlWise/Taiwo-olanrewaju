@@ -92,6 +92,7 @@ export const ALL_BOOKS_QUERY = defineQuery(`
     tier,
     books[] {
       title,
+      "slug": slug.current,
       summary,
       price,
       isbn,
@@ -115,7 +116,44 @@ export const ALL_BOOKS_QUERY = defineQuery(`
   }
 `);
 
-// ── All Amazon Books ───────────────────────────────────────────────────────────
+// ── Single Book by Slug ───────────────────────────────────────────────────────
+export const BOOK_BY_SLUG_QUERY = defineQuery(`
+  *[_type == "store" && count(books[slug.current == $slug]) > 0][0] {
+    tier,
+    "book": books[slug.current == $slug][0] {
+      title,
+      "slug": slug.current,
+      summary,
+      price,
+      isbn,
+      publishedDate,
+      coverImage {
+        asset->{ url }
+      },
+      coverImageAlt,
+      author-> {
+        name,
+        image { asset->{ url }, alt }
+      },
+      categories[]-> {
+        _id,
+        title,
+        slug
+      },
+      "fileUrl": bookupload.asset->url,
+      paymentLink
+    }
+  }
+`);
+
+// ── All Book Slugs (for generateStaticParams) ────────────────────────────────
+export const ALL_BOOK_SLUGS_QUERY = defineQuery(`
+  *[_type == "store"] {
+    "slugs": books[defined(slug.current)][].slug.current
+  }
+`);
+
+
 export const ALL_AMAZON_BOOKS_QUERY = defineQuery(`
   *[_type == "amazon"]{
   _id,
