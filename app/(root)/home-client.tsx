@@ -605,6 +605,7 @@ export default function HomeClient({ initialBlogPosts, initialFreeBook }: HomeCl
       </section>
 
       {/* Google Reviews Section */}
+      <div className="elfsight-app-bb026e1f-78cc-46af-a178-419d9b07212f" data-elfsight-app-lazy></div>
       {/* <GoogleReviews /> */}
 
       {/* Blog Preview Section */}

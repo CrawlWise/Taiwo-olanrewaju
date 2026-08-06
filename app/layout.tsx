@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SanityLive } from "@/sanity/live";
 import "./globals.css";
-
+import Script from "next/script";
 
 export const metadata: Metadata = {
   title: "Taiwo Olanrewaju | Financial Advisor & Educator",
@@ -16,6 +16,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="font-sans min-h-screen flex flex-col bg-background text-foreground">
+        <Script src="https://elfsightcdn.com/platform.js" async></Script>
         {children}
         <SanityLive/>
       </body>
