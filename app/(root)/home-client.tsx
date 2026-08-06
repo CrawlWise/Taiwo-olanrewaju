@@ -605,8 +605,8 @@ export default function HomeClient({ initialBlogPosts, initialFreeBook }: HomeCl
       </section>
 
       {/* Google Reviews Section */}
-      <div className="elfsight-app-bb026e1f-78cc-46af-a178-419d9b07212f" data-elfsight-app-lazy></div>
-      {/* <GoogleReviews /> */}
+      <div className="elfsight-app-bb026e1f-78cc-46af-a178-419d9b07212f mx-auto w-full max-w-6xl rounded-3xl border border-charcoal/10 bg-white p-4 shadow-[0_20px_60px_rgba(0,0,0,0.08)] md:p-8" data-elfsight-app-lazy></div>
+      
 
       {/* Blog Preview Section */}
       <section className="py-24 bg-white relative overflow-hidden">
