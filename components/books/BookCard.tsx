@@ -67,8 +67,8 @@ export function BookCard({ book, onDownloadClick, onPurchaseClick }: BookCardPro
         ) : (
           /* Premium fallback when no cover image exists */
           <div className={`absolute inset-0 flex flex-col items-center justify-center gap-3 ${isFree
-              ? "bg-gradient-to-br from-burgundy to-burgundy-light"
-              : "bg-gradient-to-br from-charcoal via-black to-burgundy/60"
+            ? "bg-gradient-to-br from-burgundy to-burgundy-light"
+            : "bg-gradient-to-br from-charcoal via-black to-burgundy/60"
             }`}>
             <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]" />
             <div className="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,var(--tw-color-gold)_0%,transparent_70%)]" />
@@ -95,8 +95,8 @@ export function BookCard({ book, onDownloadClick, onPurchaseClick }: BookCardPro
             </Badge>
           </div>
           <div className={`absolute top-3 right-3 z-10 text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full ${isFree
-              ? "bg-burgundy/90 text-white"
-              : "bg-gold text-charcoal"
+            ? "bg-burgundy/90 text-white"
+            : "bg-gold text-charcoal"
             }`}>
 
             {isFree ? "Free" : "Premium"}
@@ -173,7 +173,7 @@ export function BookCard({ book, onDownloadClick, onPurchaseClick }: BookCardPro
                   variant="outline"
                   className={`px-4 py-5 rounded-xl font-bold text-sm flex items-center gap-2 transition-all duration-300 ${isFree
                     ? "border-burgundy/30 text-burgundy hover:bg-burgundy/5"
-                    : "border-white/20 text-white hover:bg-white/5"
+                    : "border-white/20 text-white hover:bg-white/5 cursor-pointer"
                     }`}
                 >
                   <FileText className="w-4 h-4" />
@@ -183,7 +183,7 @@ export function BookCard({ book, onDownloadClick, onPurchaseClick }: BookCardPro
 
             <Button
               onClick={handleAction}
-              className={`px-5 py-5 rounded-xl font-bold text-sm flex items-center gap-2 transition-all duration-300 transform hover:scale-[1.03] active:scale-[0.98] ${isFree
+              className={`px-5 py-5 rounded-xl font-bold text-sm flex items-center gap-2 transition-all duration-300 transform hover:scale-[1.03] active:scale-[0.98] cursor-pointer ${isFree
                 ? "bg-burgundy hover:bg-burgundy-light text-white shadow-md hover:shadow-lg cursor-pointer"
                 : "bg-gold hover:bg-gold-light text-charcoal shadow-md hover:shadow-lg cursor-pointer"
                 }`}

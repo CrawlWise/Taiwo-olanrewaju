@@ -168,4 +168,27 @@ export const ALL_AMAZON_BOOKS_QUERY = defineQuery(`
 }
   `)
 
+// ── Single Amazon Book by Slug ────────────────────────────────────────────────
+export const AMAZON_BOOK_BY_SLUG_QUERY = defineQuery(`
+  *[_type == "amazon" && (slug.current == $slug || slug == $slug)][0] {
+    _id,
+    name,
+    "slug": slug.current,
+    description,
+    "image": image.asset->url,
+    "amazonLink": amazonStoreLink[]{
+      name,
+      url
+    }
+  }
+`);
+
+// ── All Amazon Book Slugs (for generateStaticParams) ─────────────────────────
+export const ALL_AMAZON_BOOK_SLUGS_QUERY = defineQuery(`
+  *[_type == "amazon" && defined(slug.current)] {
+    "slug": slug.current
+  }
+`);
+
+
 
